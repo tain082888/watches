@@ -1,0 +1,78 @@
+brand: iwc
+display_name:
+  en: IWC Schaffhausen
+  zh: 万国
+website: https://www.iwc.com
+founded: 1868
+
+source_priority:
+  - domain: iwc.com
+    tier: 1
+  - domain: hodinkee.com
+    tier: 2
+  - domain: monochrome-watches.com
+    tier: 2
+  - domain: watchtime.com
+    tier: 2
+
+fields:
+  complication:
+    type: multi-enum
+    values:
+      - chronograph
+      - perpetual-calendar
+      - annual-calendar
+      - moonphase
+      - power-reserve
+      - world-timer
+      - tourbillon
+      - split-seconds
+      - minute-repeater
+      - date-only
+      - none
+    required: false
+
+  pilot_category:
+    type: enum
+    values: [mark-series, big-pilot, top-gun, spitfire, le-petit-prince, classic, none]
+    required: false
+    notes: 飞行员系列的子分类
+
+  movement_origin:
+    type: enum
+    values: [in-house, modified-eta, eta-base, valjoux-base, unitas-base]
+    required: false
+    notes: 自产 vs 外购机芯
+
+  limited_edition:
+    type: object
+    fields:
+      is_limited: boolean
+      total_pieces: number
+      dedication: string
+    required: false
+
+  case_size_class:
+    type: enum
+    values: [36mm, 39mm, 40mm, 41mm, 42mm, 43mm, 44mm, 45mm, 46mm, 48mm, 55mm]
+    required: false
+
+collections:
+  - slug: pilot-mark
+    name: Pilot's Mark Series
+  - slug: big-pilot
+    name: Big Pilot
+  - slug: pilot-chronograph
+    name: Pilot's Chronograph
+  - slug: portugieser
+    name: Portugieser
+  - slug: portofino
+    name: Portofino
+  - slug: ingenieur
+    name: Ingenieur
+  - slug: aquatimer
+    name: Aquatimer
+  - slug: da-vinci
+    name: Da Vinci
+  - slug: pilot-top-gun
+    name: Pilot Top Gun

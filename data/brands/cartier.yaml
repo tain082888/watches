@@ -1,0 +1,85 @@
+brand: cartier
+display_name:
+  en: Cartier
+  zh: 卡地亚
+website: https://www.cartier.com
+founded: 1847
+
+source_priority:
+  - domain: cartier.com
+    tier: 1
+  - domain: hodinkee.com
+    tier: 2
+  - domain: fratellowatches.com
+    tier: 2
+
+fields:
+  case_shape:
+    type: enum
+    values:
+      - round
+      - square
+      - rectangular
+      - tonneau
+      - cushion
+      - oval
+      - asymmetric
+      - crash
+      - other
+    required: true
+    notes: 卡地亚异形表壳是核心分类维度，故设为必填
+
+  case_size_format:
+    type: string
+    required: false
+    notes: 卡地亚常用"大中小"规格，如 "Large" "Medium" "Small"，与毫米数互补
+
+  gem_setting:
+    type: enum
+    values: [none, diamond-bezel, full-pave, baguette, sapphire, emerald, mixed]
+    required: false
+
+  movement_type:
+    type: enum
+    values: [manual, automatic, quartz]
+    required: false
+    notes: 卡地亚石英款占比高，需明确区分
+
+  movement_origin:
+    type: enum
+    values: [manufacture, eta-base, piaget-base, jlc-base, quartz-cartier]
+    required: false
+
+  crown_stone:
+    type: enum
+    values: [sapphire, spinel, ruby, none]
+    required: false
+    notes: 表冠宝石是卡地亚视觉标识之一
+
+collections:
+  - slug: tank
+    name: Tank
+  - slug: tank-must
+    name: Tank Must
+  - slug: tank-americaine
+    name: Tank Américaine
+  - slug: tank-francaise
+    name: Tank Française
+  - slug: tank-louis-cartier
+    name: Tank Louis Cartier
+  - slug: santos
+    name: Santos de Cartier
+  - slug: santos-dumont
+    name: Santos-Dumont
+  - slug: ballon-bleu
+    name: Ballon Bleu
+  - slug: pasha
+    name: Pasha de Cartier
+  - slug: ronde
+    name: Ronde de Cartier
+  - slug: panthere
+    name: Panthère de Cartier
+  - slug: crash
+    name: Crash
+  - slug: privee
+    name: Cartier Privé

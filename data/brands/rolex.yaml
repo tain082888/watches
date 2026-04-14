@@ -1,0 +1,101 @@
+brand: rolex
+display_name:
+  en: Rolex
+  zh: 劳力士
+website: https://www.rolex.com
+founded: 1905
+
+# Claude 查证此品牌事实时的源优先级
+source_priority:
+  - domain: rolex.com
+    tier: 1
+    notes: 在产款规格权威源
+  - domain: bobswatches.com
+    tier: 3
+    notes: Reference Library 对 ref 号最全
+  - domain: hodinkee.com
+    tier: 2
+  - domain: fratellowatches.com
+    tier: 2
+  - domain: watchprosite.com
+    tier: 3
+    notes: 古董款考据强
+
+# 本品牌专属扩展字段
+fields:
+  bezel_type:
+    type: enum
+    values:
+      - ceramic-unidirectional
+      - ceramic-bidirectional
+      - aluminum-unidirectional
+      - engraved
+      - smooth
+      - fluted
+      - domed
+      - gem-set
+    required: false
+
+  crown_guards:
+    type: boolean
+    required: false
+
+  lume:
+    type: enum
+    values: [chromalight-blue, chromalight-green, super-luminova, tritium, radium, none]
+    required: false
+
+  cyclops:
+    type: boolean
+    required: false
+    notes: 日历窗上的放大镜
+
+  generation_family:
+    type: enum
+    values: [four-digit, five-digit, six-digit-116, six-digit-126, vintage-pre-1960]
+    required: false
+    notes: ref 号代际，便于演进系列归类
+
+  nickname_category:
+    type: enum
+    values: [sport, dress, vintage, dressport]
+    required: false
+
+# 常见系列 → collection slug 映射，新建 ref 时用
+collections:
+  - slug: oyster-perpetual
+    name: Oyster Perpetual
+  - slug: datejust
+    name: Datejust
+  - slug: day-date
+    name: Day-Date
+  - slug: submariner
+    name: Submariner
+  - slug: sea-dweller
+    name: Sea-Dweller
+  - slug: deepsea
+    name: Deepsea
+  - slug: gmt-master-ii
+    name: GMT-Master II
+  - slug: explorer
+    name: Explorer
+  - slug: explorer-ii
+    name: Explorer II
+  - slug: daytona
+    name: Cosmograph Daytona
+  - slug: yacht-master
+    name: Yacht-Master
+  - slug: yacht-master-ii
+    name: Yacht-Master II
+  - slug: sky-dweller
+    name: Sky-Dweller
+  - slug: air-king
+    name: Air-King
+  - slug: milgauss
+    name: Milgauss
+  - slug: cellini
+    name: Cellini
+  - slug: "1908"
+    name: Perpetual 1908
+  - slug: land-dweller
+    name: Land-Dweller

@@ -1,0 +1,64 @@
+# 横切品牌的标签系统（见 docs/SCHEMA.md §Tags Layer）
+# 每个型号建议 3-6 个标签，不要超过 8 个
+
+complication:
+  - chronograph
+  - gmt
+  - perpetual-calendar
+  - annual-calendar
+  - moonphase
+  - world-timer
+  - dual-time
+  - power-reserve
+  - tourbillon
+  - split-seconds
+  - minute-repeater
+
+style:
+  - diver
+  - pilot
+  - dress
+  - field
+  - racing
+  - everyday
+  - tool-watch
+  - sport-elegant
+
+case:
+  - integrated-bracelet
+  - cushion-case
+  - tonneau-case
+  - square-case
+  - rectangular-case
+  - round-case
+  - asymmetric-case
+
+size:
+  - 34mm-class      # 33-35
+  - 36mm-class      # 36-37
+  - 38mm-class      # 38-39
+  - 40mm-class      # 40-41
+  - 42mm-class      # 42-43
+  - oversize        # 44+
+
+power:
+  - automatic
+  - manual-wind
+  - quartz
+  - solar
+
+spec:
+  - chronometer     # COSC 认证
+  - superlative     # 劳力士超卓天文台
+  - 100m            # 防水档位
+  - 200m
+  - 300m
+  - 500m-plus
+
+material:
+  - steel-only
+  - full-gold
+  - two-tone
+  - platinum-case
+  - titanium-case
+  - ceramic-case

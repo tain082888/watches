@@ -1,0 +1,68 @@
+baseURL = "https://watchpedia.example.com/"   # TODO: 替换为实际域名
+languageCode = "zh-cn"
+defaultContentLanguage = "zh-cn"
+title = "名表百科"
+theme = "PaperMod"                             # 本机执行：git submodule add https://github.com/adityatelange/hugo-PaperMod.git themes/PaperMod
+enableRobotsTXT = true
+hasCJKLanguage = true
+
+# 构建时不处理项目自身文档
+ignoreFiles = ["^docs/", "^README\\.md$", "^CLAUDE\\.md$"]
+
+[pagination]
+  pagerSize = 20
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true                              # 允许 md 内嵌 HTML，用于图表/信息图
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+
+[params]
+  env = "production"
+  description = "结构化多品牌腕表知识库 · 全历史型号档案 · 跨品牌对比"
+  author = "owner"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = false
+  ShowWordCount = false
+  ShowToc = true
+  TocOpen = false
+
+  [params.homeInfoParams]
+    Title = "名表百科"
+    Content = "结构化 · 多品牌 · 全历史型号 · 跨代际对比"
+
+# 顶层菜单：品牌 / 对比 / 评测 / 资讯 / 指南
+[[menu.main]]
+  name = "品牌"
+  url = "/brands/"
+  weight = 10
+[[menu.main]]
+  name = "对比"
+  url = "/comparisons/"
+  weight = 20
+[[menu.main]]
+  name = "评测"
+  url = "/reviews/"
+  weight = 30
+[[menu.main]]
+  name = "资讯"
+  url = "/news/"
+  weight = 40
+[[menu.main]]
+  name = "指南"
+  url = "/guides/"
+  weight = 50
+
+[taxonomies]
+  brand = "brands"
+  collection = "collections"
+  tag = "tags"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]               # JSON 供后续加站内搜索用

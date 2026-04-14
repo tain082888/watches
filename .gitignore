@@ -1,0 +1,40 @@
+# Hugo 构建产物
+/public/
+/resources/
+/.hugo_build.lock
+
+# 本地预览临时文件
+/static/resource_generated/
+
+# 操作系统
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# 编辑器
+.vscode/
+.idea/
+*.iml
+
+# Obsidian 工作区配置（保留 .obsidian/ 目录方便同步，但排除本地状态）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+
+# Node（如果以后加脚本）
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python（如果以后加校验脚本）
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 密钥和本地配置
+.env
+.env.local
+*.secret

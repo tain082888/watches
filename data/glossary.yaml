@@ -1,0 +1,98 @@
+# 术语表 - 腕表圈中文黑话与专业术语
+# Hugo 模板可用于 tooltip 或词条页
+# 新增条目时 commit message 用 glossary(add): <term>
+
+terms:
+  # === 劳力士相关黑话 ===
+  - term: 黑水鬼
+    en: Black Submariner
+    refers_to: ["126610LN", "116610LN", "16610"]
+    brand: rolex
+    category: nickname
+    description: 劳力士黑面黑圈潜航者日历款的中文俗称
+
+  - term: 绿水鬼
+    en: Hulk / Kermit / Starbucks
+    refers_to: ["116610LV", "16610LV", "126610LV"]
+    brand: rolex
+    category: nickname
+    description: 绿面绿圈潜航者的统称，细分见各具体 ref
+
+  - term: 可乐圈
+    en: Pepsi
+    refers_to: ["126710BLRO", "16710", "1675"]
+    brand: rolex
+    category: nickname
+    description: 红蓝双色圈的 GMT-Master II
+
+  - term: 蝙蝠侠
+    en: Batman / Batgirl
+    refers_to: ["116710BLNR", "126710BLNR"]
+    brand: rolex
+    category: nickname
+    description: 黑蓝圈 GMT-Master II
+
+  - term: 熊猫迪
+    en: Panda Daytona
+    refers_to: ["116500LN"]
+    brand: rolex
+    category: nickname
+    description: 白盘黑眼迪通拿
+
+  # === 通用术语 ===
+  - term: 公价
+    en: MSRP / retail price
+    category: market
+    description: 品牌官方零售价
+
+  - term: 溢价
+    en: premium over retail
+    category: market
+    description: 二级市场价格高于公价部分
+
+  - term: 打折
+    en: below retail
+    category: market
+    description: 二级市场价格低于公价
+
+  - term: 一体化链带
+    en: integrated bracelet
+    category: design
+    description: 表带与表壳融合设计，始于 1970s Genta 风潮
+
+  - term: 煤气管
+    en: crown protector / gas-tube bezel
+    category: design
+    description: 特指皇家橡树离岸型表圈两侧的橡胶护圈，或 Deepsea 的泄压阀
+
+  - term: 蚝式
+    en: Oyster
+    brand: rolex
+    category: design
+    description: 劳力士 1926 年申请的防水表壳专利，现为在产款通用表壳系统
+
+  - term: 水晶
+    en: sapphire crystal
+    category: material
+    description: 蓝宝石玻璃
+
+  - term: 陶圈
+    en: ceramic bezel
+    category: material
+    description: 陶瓷外圈，抗刮防褪色
+
+  - term: 铝圈
+    en: aluminum bezel insert
+    category: material
+    description: 早期运动款使用的铝质圈口嵌片，会褪色
+
+  # === 机芯术语 ===
+  - term: 自产机芯
+    en: in-house movement / manufacture
+    category: movement
+    description: 品牌自主研发生产的机芯
+
+  - term: ETA 底子
+    en: ETA-based movement
+    category: movement
+    description: 基于 ETA 基础机芯改造的机芯
